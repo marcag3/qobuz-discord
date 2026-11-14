@@ -26,3 +26,4 @@ vitest.integration.config.ts
 docker-compose.yml
 Dockerfile
 .dockerignore
+scripts
